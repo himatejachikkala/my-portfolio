@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sai's personal developer portfolio">
+
+    <meta name="author" content="Sai">
+
+    <title>Sai | Full-Stack Developer Portfolio</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+
+        <nav class="nav container">
+
+            <a href="#home" class="logo">
+                SAI<span>.DEV</span>
+            </a>
+
+            <button
+                id="menuToggle"
+                class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#about">About</a>
+
+                <a href="#skills">Skills</a>
+
+                <a href="#projects">Projects</a>
+
+                <a href="#education">Education</a>
+
+                <a href="#contact">Contact</a>
+
+                <button id="themeBtn" class="theme-btn" type="button">
+                    Light Mode
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section id="home" class="hero container section">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    ASPIRING SOFTWARE DEVELOPER
+                </p>
+
+                <h1>
+                    Hi, I'm <span>Sai.</span>
+                </h1>
+
+                <h2>
+                    I build useful things with code.
+                </h2>
+
+                <p class="muted">
+                    I'm learning full-stack development
+                    and enjoy turning ideas into practical
+                    web applications.
+                </p>
+
+                <div class="actions">
+
+                    <a href="#projects" class="button primary">
+                        View Projects
+                    </a>
+
+                    <a
+                        href="documents/resume.pdf"
+                        class="button secondary"
+                        target="_blank"
+                        rel="noopener">
+
+                        View Resume
+
+                    </a>
+
+                </div>
+
+                <p class="social">
+
+                    <a href="https://github.com/"
+                       target="_blank"
+                       rel="noopener">
+                        GitHub
+                    </a>
+
+                    |
+
+                    <a href="https://linkedin.com/"
+                       target="_blank"
+                       rel="noopener">
+                        LinkedIn
+                    </a>
+
+                </p>
+
+            </div>
+
+
+            <div class="photo-wrap">
+
+                <img
+                    src="photos/profile.png"
+                    alt="Sai's profile"
+                    class="profile-photo"
+                    onerror="this.hidden=true; document.getElementById('photoFallback').hidden=false;">
+
+                <div id="photoFallback" class="photo-fallback" hidden>
+                    SAI
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section id="about" class="container section">
+
+            <p class="eyebrow">
+                GET TO KNOW ME
+            </p>
+
+            <h2>About Me</h2>
+
+            <div class="panel">
+
+                <p>
+                    I'm a Computer Science student interested
+                    in software development, problem solving
+                    and building real-world applications.
+                </p>
+
+                <p>
+                    My goal is to understand how applications
+                    work from the user interface to the
+                    backend and database.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS SECTION ================= -->
+
+        <section id="skills" class="container section">
+
+            <p class="eyebrow">
+                WHAT I'M LEARNING
+            </p>
+
+            <h2>Technical Skills</h2>
+
+            <div class="skills-grid">
+
+                <article class="panel">
+
+                    <h3>Frontend</h3>
+
+                    <p>
+                        HTML · CSS · JavaScript
+                    </p>
+
+                </article>
+
+
+                <article class="panel">
+
+                    <h3>Backend</h3>
+
+                    <p>
+                        Python · FastAPI
+                    </p>
+
+                </article>
+
+
+                <article class="panel">
+
+                    <h3>Database</h3>
+
+                    <p>
+                        SQL · MySQL
+                    </p>
+
+                </article>
+
+
+                <article class="panel">
+
+                    <h3>Tools</h3>
+
+                    <p>
+                        VS Code · Git · GitHub
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+
+        <section id="projects" class="container section">
+
+            <p class="eyebrow">
+                WHAT I'VE BUILT
+            </p>
+
+            <h2>My Projects</h2>
+
+            <p class="muted">
+                Project details are loaded from the
+                FastAPI backend.
+            </p>
+
+
+            <!-- Project filters -->
+
+            <div class="filters">
+
+                <button
+                    class="filter-btn active"
+                    data-filter="all"
+                    type="button">
+                    All
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="web"
+                    type="button">
+                    Web
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="python"
+                    type="button">
+                    Python
+                </button>
+
+            </div>
+
+
+            <!-- JavaScript will insert projects here -->
+
+            <div id="projectsGrid" class="projects-grid">
+
+                <p class="muted">
+                    Loading projects...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EDUCATION SECTION ================= -->
+
+        <section id="education" class="container section">
+
+            <p class="eyebrow">
+                MY LEARNING JOURNEY
+            </p>
+
+            <h2>Education</h2>
+
+            <div class="panel">
+
+                <h3>
+                    B.Tech — Computer Science and Engineering
+                </h3>
+
+                <p>
+                    Pragati Engineering College
+                </p>
+
+                <p class="muted">
+                    Add your study dates and CGPA here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ACHIEVEMENTS SECTION ================= -->
+
+        <section id="achievements" class="container section">
+
+            <p class="eyebrow">
+                MILESTONES
+            </p>
+
+            <h2>Achievements & Certifications</h2>
+
+            <div class="panel">
+
+                <p>
+                    Add your certifications, awards,
+                    badges and achievements here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INTERESTS SECTION ================= -->
+
+        <section id="interests" class="container section">
+
+            <p class="eyebrow">
+                BEYOND CODE
+            </p>
+
+            <h2>My Interests</h2>
+
+            <div class="chips">
+
+                <span>Technology</span>
+
+                <span>Problem Solving</span>
+
+                <span>Music</span>
+
+                <span>Learning</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section id="contact" class="container section">
+
+            <p class="eyebrow">
+                LET'S CONNECT
+            </p>
+
+            <h2>Contact Me</h2>
+
+
+            <form id="contactForm" class="panel contact-form">
+
+                <label for="name">
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    maxlength="100"
+                    required
+                    placeholder="Enter your name">
+
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    maxlength="254"
+                    required
+                    placeholder="Enter your email">
+
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    maxlength="5000"
+                    required
+                    placeholder="Write your message">
+                </textarea>
+
+
+                <button
+                    id="sendButton"
+                    class="button primary"
+                    type="submit">
+
+                    Send Message
+
+                </button>
+
+
+                <p id="formStatus" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-inner">
+
+            <p>
+                © <span id="currentYear"></span>
+                Sai. Built with HTML, CSS, JavaScript and FastAPI.
+            </p>
+
+            <a href="#home">
+                Back to Top ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

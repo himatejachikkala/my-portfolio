@@ -1,0 +1,6 @@
+
+fastapi[standard]
+sqlalchemy>=2.0
+pymysql
+pydantic-settings
+email-validator
